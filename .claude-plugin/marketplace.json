@@ -21,7 +21,6 @@
     {
       "name": "claude-mem",
       "description": "Memory compression system for Claude Code - persist context across sessions.",
-      "version": "13.10.2",
       "source": "./claude-mem/plugin",
       "author": {
         "name": "Alex Newman"
@@ -32,7 +31,6 @@
     {
       "name": "hyperframes",
       "description": "HyperFrames by HeyGen. Write HTML, render video. Compositions, GSAP and runtime adapter animations, captions, voiceovers, audio-reactive visuals, and website-to-video capture for HyperFrames.",
-      "version": "0.7.57",
       "source": "./hyperframes",
       "author": {
         "name": "HeyGen",
@@ -46,7 +44,6 @@
     {
       "name": "impeccable",
       "description": "Design fluency for frontend development. 1 skill with 24 commands and curated anti-pattern detection.",
-      "version": "4.5.2",
       "source": "./impeccable",
       "author": {
         "name": "Paul Bakaus"
@@ -58,7 +55,6 @@
     {
       "name": "marketing-skills",
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
-      "version": "2.14.0",
       "source": "./marketingskills",
       "author": {
         "name": "Corey Haines"
@@ -70,7 +66,6 @@
     {
       "name": "mattpocock-skills",
       "description": "Matt Pocock's agent skills for real engineering — grilling, spec/ticket flows, TDD, code review, domain modelling and more. Plug-and-play, not vibe coding.",
-      "version": "1.2.0",
       "source": "./mattpocock-skills",
       "author": {
         "name": "Matt Pocock",
@@ -83,7 +78,6 @@
     {
       "name": "matt-plus",
       "description": "原版技能移植：设计咨询、文档生成与同步、安全与测试审计、React Native、可观测性与代码简化。",
-      "version": "0.3.0",
       "source": "./matt-plus",
       "author": {
         "name": "Long"
@@ -95,7 +89,6 @@
     {
       "name": "ponytail",
       "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
-      "version": "4.8.4",
       "source": "./ponytail",
       "author": {
         "name": "Dietrich Gebert",
@@ -105,7 +98,6 @@
     {
       "name": "seo-skills",
       "description": "SEO and GEO skills covering technical audits, keyword research, content optimization, AI search visibility, link building, and copywriting.",
-      "version": "1.3.0",
       "source": "./seo-skills",
       "author": {
         "name": "Ilias Ism",
@@ -118,7 +110,6 @@
     {
       "name": "taste-skill",
       "description": "tasteskill v2: art direction for websites, product pages, dashboards and app screens, with a library of researched directions, real pictures from open collections and a real-browser inspector.",
-      "version": "2.1.5",
       "source": "./taste-skill",
       "skills": ["./skills/taste-skill"],
       "author": {
@@ -132,7 +123,6 @@
     {
       "name": "ui-ux-pro-max",
       "description": "UI/UX design intelligence. Searchable local database with 84 styles, 161 palettes, 73 font pairings, 25 charts, and 17 stacks.",
-      "version": "2.11.0",
       "source": "./ui-ux-pro-max-skill",
       "author": {
         "name": "nextlevelbuilder"
@@ -142,7 +132,6 @@
     {
       "name": "superpowers",
       "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques.",
-      "version": "6.1.1",
       "source": "./superpowers",
       "author": {
         "name": "Jesse Vincent",
