@@ -128,18 +128,6 @@
         "name": "nextlevelbuilder"
       },
       "license": "MIT"
-    },
-    {
-      "name": "superpowers",
-      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques.",
-      "source": "./superpowers",
-      "author": {
-        "name": "Jesse Vincent",
-        "email": "jesse@fsck.com"
-      },
-      "homepage": "https://github.com/obra/superpowers",
-      "repository": "https://github.com/obra/superpowers",
-      "license": "MIT"
     }
   ]
 }
